@@ -1,7 +1,7 @@
 // Offline shell. Pages come from the network first, so a new deploy is
 // used at once. Hashed files are served from the cache and updated in the
 // background. Raise VERSION to drop old caches.
-const VERSION = 'v5';
+const VERSION = 'v7';
 const TIMEOUT = 4000;
 const CACHE = 'my-health-tracker-' + VERSION;
 const SHELL = new URL('./', self.location.href).href;
